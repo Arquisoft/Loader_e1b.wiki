@@ -8,4 +8,5 @@
 
 # Acuerdan
 
-- Hacer la documentación y hacer las modificaciones necesarias
+- Hacer la documentación y hacer las modificaciones necesarias:
+    - En cuanto a la documentación se acuerda la lectura individual del anterior documento y la puesta en común de las modificaciones a añadir.
